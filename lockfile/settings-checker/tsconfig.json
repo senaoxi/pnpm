@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,24 +9,36 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../__utils__/prepare"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../catalogs/types"
-    },
-    {
-      "path": "../../config/parse-overrides"
-    },
-    {
-      "path": "../../crypto/hash"
-    },
-    {
-      "path": "../types"
-    },
-    {
-      "path": "../verification"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../__utils__/prepare/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/prepare during Limina migration."
+      },
+      {
+        "path": "../../catalogs/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../catalogs/types during Limina migration."
+      },
+      {
+        "path": "../../config/parse-overrides/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/parse-overrides during Limina migration."
+      },
+      {
+        "path": "../../crypto/hash/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../crypto/hash during Limina migration."
+      },
+      {
+        "path": "../types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../types during Limina migration."
+      },
+      {
+        "path": "../verification/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../verification during Limina migration."
+      }
+    ]
+  }
 }

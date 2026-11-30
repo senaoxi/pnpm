@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,51 +9,72 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../bins/linker"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../bins/remover"
-    },
-    {
-      "path": "../../bins/resolver"
-    },
-    {
-      "path": "../../cli/command"
-    },
-    {
-      "path": "../../cli/utils"
-    },
-    {
-      "path": "../../config/matcher"
-    },
-    {
-      "path": "../../config/reader"
-    },
-    {
-      "path": "../../core/core-loggers"
-    },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../deps/inspection/list"
-    },
-    {
-      "path": "../../installing/deps-installer"
-    },
-    {
-      "path": "../../pkg-manifest/reader"
-    },
-    {
-      "path": "../../store/connection-manager"
-    },
-    {
-      "path": "../packages"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../bins/linker/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../bins/linker during Limina migration."
+      },
+      {
+        "path": "../../bins/remover/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../bins/remover during Limina migration."
+      },
+      {
+        "path": "../../bins/resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../bins/resolver during Limina migration."
+      },
+      {
+        "path": "../../cli/command/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../cli/command during Limina migration."
+      },
+      {
+        "path": "../../cli/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../cli/utils during Limina migration."
+      },
+      {
+        "path": "../../config/matcher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/matcher during Limina migration."
+      },
+      {
+        "path": "../../config/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/reader during Limina migration."
+      },
+      {
+        "path": "../../core/core-loggers/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/core-loggers during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../deps/inspection/list/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/inspection/list during Limina migration."
+      },
+      {
+        "path": "../../installing/deps-installer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../installing/deps-installer during Limina migration."
+      },
+      {
+        "path": "../../pkg-manifest/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../pkg-manifest/reader during Limina migration."
+      },
+      {
+        "path": "../../store/connection-manager/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/connection-manager during Limina migration."
+      },
+      {
+        "path": "../packages/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../packages during Limina migration."
+      }
+    ]
+  }
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,27 +9,40 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/constants"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../crypto/object-hasher"
-    },
-    {
-      "path": "../../lockfile/types"
-    },
-    {
-      "path": "../../lockfile/utils"
-    },
-    {
-      "path": "../../resolving/resolver-base"
-    },
-    {
-      "path": "../path"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../crypto/object-hasher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../crypto/object-hasher during Limina migration."
+      },
+      {
+        "path": "../../lockfile/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/types during Limina migration."
+      },
+      {
+        "path": "../../lockfile/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/utils during Limina migration."
+      },
+      {
+        "path": "../../resolving/resolver-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/resolver-base during Limina migration."
+      },
+      {
+        "path": "../path/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../path during Limina migration."
+      }
+    ]
+  }
 }

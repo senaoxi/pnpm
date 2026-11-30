@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -9,33 +10,48 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../config/reader"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/core-loggers"
-    },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/logger"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../deps/inspection/peers-issues-renderer"
-    },
-    {
-      "path": "../../installing/dedupe/issues-renderer"
-    },
-    {
-      "path": "../../installing/dedupe/types"
-    },
-    {
-      "path": "../meta"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../config/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/reader during Limina migration."
+      },
+      {
+        "path": "../../core/core-loggers/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/core-loggers during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../deps/inspection/peers-issues-renderer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/inspection/peers-issues-renderer during Limina migration."
+      },
+      {
+        "path": "../../installing/dedupe/issues-renderer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../installing/dedupe/issues-renderer during Limina migration."
+      },
+      {
+        "path": "../../installing/dedupe/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../installing/dedupe/types during Limina migration."
+      },
+      {
+        "path": "../meta/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../meta during Limina migration."
+      }
+    ]
+  }
 }

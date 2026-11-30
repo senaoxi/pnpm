@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,12 +9,20 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/types"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../deps/graph-sequencer"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../deps/graph-sequencer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/graph-sequencer during Limina migration."
+      }
+    ]
+  }
 }

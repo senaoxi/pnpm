@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,36 +9,52 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../__utils__/prepare"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../bins/resolver"
-    },
-    {
-      "path": "../../catalogs/config"
-    },
-    {
-      "path": "../../catalogs/resolver"
-    },
-    {
-      "path": "../../catalogs/types"
-    },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../hooks/pnpmfile"
-    },
-    {
-      "path": "../../resolving/jsr-specifier-parser"
-    },
-    {
-      "path": "../../workspace/project-manifest-reader"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../__utils__/prepare/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/prepare during Limina migration."
+      },
+      {
+        "path": "../../bins/resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../bins/resolver during Limina migration."
+      },
+      {
+        "path": "../../catalogs/config/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../catalogs/config during Limina migration."
+      },
+      {
+        "path": "../../catalogs/resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../catalogs/resolver during Limina migration."
+      },
+      {
+        "path": "../../catalogs/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../catalogs/types during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../hooks/pnpmfile/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../hooks/pnpmfile during Limina migration."
+      },
+      {
+        "path": "../../resolving/jsr-specifier-parser/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/jsr-specifier-parser during Limina migration."
+      },
+      {
+        "path": "../../workspace/project-manifest-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/project-manifest-reader during Limina migration."
+      }
+    ]
+  }
 }

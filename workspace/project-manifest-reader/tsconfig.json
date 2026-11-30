@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,27 +9,40 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../__utils__/test-fixtures"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../fs/graceful-fs"
-    },
-    {
-      "path": "../../pkg-manifest/utils"
-    },
-    {
-      "path": "../../text/comments-parser"
-    },
-    {
-      "path": "../project-manifest-writer"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../__utils__/test-fixtures/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/test-fixtures during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../fs/graceful-fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fs/graceful-fs during Limina migration."
+      },
+      {
+        "path": "../../pkg-manifest/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../pkg-manifest/utils during Limina migration."
+      },
+      {
+        "path": "../../text/comments-parser/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../text/comments-parser during Limina migration."
+      },
+      {
+        "path": "../project-manifest-writer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../project-manifest-writer during Limina migration."
+      }
+    ]
+  }
 }

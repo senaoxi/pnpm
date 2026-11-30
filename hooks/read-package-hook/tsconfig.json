@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,24 +9,36 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../config/matcher"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../config/parse-overrides"
-    },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../deps/peer-range"
-    },
-    {
-      "path": "../../resolving/parse-wanted-dependency"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../config/matcher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/matcher during Limina migration."
+      },
+      {
+        "path": "../../config/parse-overrides/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/parse-overrides during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../deps/peer-range/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/peer-range during Limina migration."
+      },
+      {
+        "path": "../../resolving/parse-wanted-dependency/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/parse-wanted-dependency during Limina migration."
+      }
+    ]
+  }
 }

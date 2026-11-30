@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,18 +9,28 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../bins/resolver"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../crypto/hash"
-    },
-    {
-      "path": "../../pkg-manifest/reader"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../bins/resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../bins/resolver during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../crypto/hash/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../crypto/hash during Limina migration."
+      },
+      {
+        "path": "../../pkg-manifest/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../pkg-manifest/reader during Limina migration."
+      }
+    ]
+  }
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,15 +9,24 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/constants"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../store/cafs"
-    },
-    {
-      "path": "../../store/index"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../store/cafs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/cafs during Limina migration."
+      },
+      {
+        "path": "../../store/index/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/index during Limina migration."
+      }
+    ]
+  }
 }

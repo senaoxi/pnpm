@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,36 +9,52 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/error"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/logger"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../exec/prepare-package"
-    },
-    {
-      "path": "../../fs/packlist"
-    },
-    {
-      "path": "../../store/cafs"
-    },
-    {
-      "path": "../../store/create-cafs-store"
-    },
-    {
-      "path": "../../store/index"
-    },
-    {
-      "path": "../../worker"
-    },
-    {
-      "path": "../fetcher-base"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../exec/prepare-package/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../exec/prepare-package during Limina migration."
+      },
+      {
+        "path": "../../fs/packlist/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fs/packlist during Limina migration."
+      },
+      {
+        "path": "../../store/cafs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/cafs during Limina migration."
+      },
+      {
+        "path": "../../store/create-cafs-store/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/create-cafs-store during Limina migration."
+      },
+      {
+        "path": "../../store/index/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/index during Limina migration."
+      },
+      {
+        "path": "../../worker/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../worker during Limina migration."
+      },
+      {
+        "path": "../fetcher-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../fetcher-base during Limina migration."
+      }
+    ]
+  }
 }

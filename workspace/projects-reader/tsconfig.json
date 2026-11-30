@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,24 +9,36 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../cli/utils"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/constants"
-    },
-    {
-      "path": "../../core/logger"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../project-manifest-reader"
-    },
-    {
-      "path": "../workspace-manifest-reader"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../cli/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../cli/utils during Limina migration."
+      },
+      {
+        "path": "../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../project-manifest-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../project-manifest-reader during Limina migration."
+      },
+      {
+        "path": "../workspace-manifest-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../workspace-manifest-reader during Limina migration."
+      }
+    ]
+  }
 }

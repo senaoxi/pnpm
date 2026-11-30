@@ -1,4 +1,5 @@
 {
+  "$schema": "../../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,30 +9,44 @@
     "src/**/*.ts",
     "../../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../../__utils__/test-fixtures"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../../config/matcher"
-    },
-    {
-      "path": "../../../config/parse-overrides"
-    },
-    {
-      "path": "../../../core/error"
-    },
-    {
-      "path": "../../../core/types"
-    },
-    {
-      "path": "../../../lockfile/fs"
-    },
-    {
-      "path": "../../../lockfile/walker"
-    },
-    {
-      "path": "../../path"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../../__utils__/test-fixtures/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../__utils__/test-fixtures during Limina migration."
+      },
+      {
+        "path": "../../../config/matcher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../config/matcher during Limina migration."
+      },
+      {
+        "path": "../../../config/parse-overrides/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../config/parse-overrides during Limina migration."
+      },
+      {
+        "path": "../../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/error during Limina migration."
+      },
+      {
+        "path": "../../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/types during Limina migration."
+      },
+      {
+        "path": "../../../lockfile/fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../lockfile/fs during Limina migration."
+      },
+      {
+        "path": "../../../lockfile/walker/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../lockfile/walker during Limina migration."
+      },
+      {
+        "path": "../../path/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../path during Limina migration."
+      }
+    ]
+  }
 }

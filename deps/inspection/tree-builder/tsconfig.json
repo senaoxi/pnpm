@@ -1,4 +1,5 @@
 {
+  "$schema": "../../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,48 +9,68 @@
     "src/**/*.ts",
     "../../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../../__utils__/test-fixtures"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../../config/matcher"
-    },
-    {
-      "path": "../../../config/normalize-registries"
-    },
-    {
-      "path": "../../../core/constants"
-    },
-    {
-      "path": "../../../core/types"
-    },
-    {
-      "path": "../../../fs/read-modules-dir"
-    },
-    {
-      "path": "../../../installing/modules-yaml"
-    },
-    {
-      "path": "../../../lockfile/detect-dep-types"
-    },
-    {
-      "path": "../../../lockfile/fs"
-    },
-    {
-      "path": "../../../lockfile/utils"
-    },
-    {
-      "path": "../../../pkg-manifest/reader"
-    },
-    {
-      "path": "../../../store/cafs"
-    },
-    {
-      "path": "../../../store/index"
-    },
-    {
-      "path": "../../path"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../../__utils__/test-fixtures/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../__utils__/test-fixtures during Limina migration."
+      },
+      {
+        "path": "../../../config/matcher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../config/matcher during Limina migration."
+      },
+      {
+        "path": "../../../config/normalize-registries/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../config/normalize-registries during Limina migration."
+      },
+      {
+        "path": "../../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/types during Limina migration."
+      },
+      {
+        "path": "../../../fs/read-modules-dir/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../fs/read-modules-dir during Limina migration."
+      },
+      {
+        "path": "../../../installing/modules-yaml/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../installing/modules-yaml during Limina migration."
+      },
+      {
+        "path": "../../../lockfile/detect-dep-types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../lockfile/detect-dep-types during Limina migration."
+      },
+      {
+        "path": "../../../lockfile/fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../lockfile/fs during Limina migration."
+      },
+      {
+        "path": "../../../lockfile/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../lockfile/utils during Limina migration."
+      },
+      {
+        "path": "../../../pkg-manifest/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../pkg-manifest/reader during Limina migration."
+      },
+      {
+        "path": "../../../store/cafs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../store/cafs during Limina migration."
+      },
+      {
+        "path": "../../../store/index/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../store/index during Limina migration."
+      },
+      {
+        "path": "../../path/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../path during Limina migration."
+      }
+    ]
+  }
 }

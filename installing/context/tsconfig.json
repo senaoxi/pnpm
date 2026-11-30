@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,33 +9,48 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/constants"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/core-loggers"
-    },
-    {
-      "path": "../../core/logger"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../lockfile/fs"
-    },
-    {
-      "path": "../../resolving/resolver-base"
-    },
-    {
-      "path": "../../store/controller"
-    },
-    {
-      "path": "../modules-yaml"
-    },
-    {
-      "path": "../read-projects-context"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../core/core-loggers/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/core-loggers during Limina migration."
+      },
+      {
+        "path": "../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../lockfile/fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/fs during Limina migration."
+      },
+      {
+        "path": "../../resolving/resolver-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/resolver-base during Limina migration."
+      },
+      {
+        "path": "../../store/controller/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/controller during Limina migration."
+      },
+      {
+        "path": "../modules-yaml/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../modules-yaml during Limina migration."
+      },
+      {
+        "path": "../read-projects-context/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../read-projects-context during Limina migration."
+      }
+    ]
+  }
 }

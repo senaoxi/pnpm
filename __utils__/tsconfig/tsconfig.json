@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "compilerOptions": {
     "allowSyntheticDefaultImports": true,
     "composite": true,

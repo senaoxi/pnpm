@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,24 +9,36 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/error"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../deps/path"
-    },
-    {
-      "path": "../../hooks/types"
-    },
-    {
-      "path": "../../resolving/resolver-base"
-    },
-    {
-      "path": "../types"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../deps/path/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/path during Limina migration."
+      },
+      {
+        "path": "../../hooks/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../hooks/types during Limina migration."
+      },
+      {
+        "path": "../../resolving/resolver-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/resolver-base during Limina migration."
+      },
+      {
+        "path": "../types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../types during Limina migration."
+      }
+    ]
+  }
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,36 +9,52 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/constants"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/logger"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../deps/path"
-    },
-    {
-      "path": "../../network/git-utils"
-    },
-    {
-      "path": "../../object/key-sorting"
-    },
-    {
-      "path": "../merger"
-    },
-    {
-      "path": "../types"
-    },
-    {
-      "path": "../utils"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../deps/path/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/path during Limina migration."
+      },
+      {
+        "path": "../../network/git-utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../network/git-utils during Limina migration."
+      },
+      {
+        "path": "../../object/key-sorting/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../object/key-sorting during Limina migration."
+      },
+      {
+        "path": "../merger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../merger during Limina migration."
+      },
+      {
+        "path": "../types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../types during Limina migration."
+      },
+      {
+        "path": "../utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../utils during Limina migration."
+      }
+    ]
+  }
 }

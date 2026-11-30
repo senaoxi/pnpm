@@ -1,4 +1,5 @@
 {
+  "$schema": "../../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,42 +9,60 @@
     "src/**/*.ts",
     "../../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../../core/logger"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../../core/types"
-    },
-    {
-      "path": "../../../lockfile/detect-dep-types"
-    },
-    {
-      "path": "../../../lockfile/types"
-    },
-    {
-      "path": "../../../lockfile/utils"
-    },
-    {
-      "path": "../../../lockfile/walker"
-    },
-    {
-      "path": "../../../pkg-manifest/reader"
-    },
-    {
-      "path": "../../../resolving/resolver-base"
-    },
-    {
-      "path": "../../../store/cafs"
-    },
-    {
-      "path": "../../../store/index"
-    },
-    {
-      "path": "../../../store/pkg-finder"
-    },
-    {
-      "path": "../license-resolver"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/types during Limina migration."
+      },
+      {
+        "path": "../../../lockfile/detect-dep-types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../lockfile/detect-dep-types during Limina migration."
+      },
+      {
+        "path": "../../../lockfile/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../lockfile/types during Limina migration."
+      },
+      {
+        "path": "../../../lockfile/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../lockfile/utils during Limina migration."
+      },
+      {
+        "path": "../../../lockfile/walker/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../lockfile/walker during Limina migration."
+      },
+      {
+        "path": "../../../pkg-manifest/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../pkg-manifest/reader during Limina migration."
+      },
+      {
+        "path": "../../../resolving/resolver-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../resolving/resolver-base during Limina migration."
+      },
+      {
+        "path": "../../../store/cafs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../store/cafs during Limina migration."
+      },
+      {
+        "path": "../../../store/index/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../store/index during Limina migration."
+      },
+      {
+        "path": "../../../store/pkg-finder/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../store/pkg-finder during Limina migration."
+      },
+      {
+        "path": "../license-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../license-resolver during Limina migration."
+      }
+    ]
+  }
 }

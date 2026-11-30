@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,33 +9,48 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../config/reader"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/logger"
-    },
-    {
-      "path": "../../workspace/projects-reader"
-    },
-    {
-      "path": "../../workspace/root-finder"
-    },
-    {
-      "path": "../../workspace/workspace-manifest-reader"
-    },
-    {
-      "path": "../command"
-    },
-    {
-      "path": "../parse-cli-args"
-    },
-    {
-      "path": "../utils"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../config/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/reader during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../workspace/projects-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/projects-reader during Limina migration."
+      },
+      {
+        "path": "../../workspace/root-finder/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/root-finder during Limina migration."
+      },
+      {
+        "path": "../../workspace/workspace-manifest-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/workspace-manifest-reader during Limina migration."
+      },
+      {
+        "path": "../command/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../command during Limina migration."
+      },
+      {
+        "path": "../parse-cli-args/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../parse-cli-args during Limina migration."
+      },
+      {
+        "path": "../utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../utils during Limina migration."
+      }
+    ]
+  }
 }

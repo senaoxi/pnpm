@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,54 +9,76 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../__utils__/prepare"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../config/parse-overrides"
-    },
-    {
-      "path": "../../config/reader"
-    },
-    {
-      "path": "../../core/constants"
-    },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../crypto/object-hasher"
-    },
-    {
-      "path": "../../installing/context"
-    },
-    {
-      "path": "../../lockfile/fs"
-    },
-    {
-      "path": "../../lockfile/settings-checker"
-    },
-    {
-      "path": "../../lockfile/verification"
-    },
-    {
-      "path": "../../resolving/resolver-base"
-    },
-    {
-      "path": "../../workspace/project-manifest-writer"
-    },
-    {
-      "path": "../../workspace/projects-reader"
-    },
-    {
-      "path": "../../workspace/state"
-    },
-    {
-      "path": "../../workspace/workspace-manifest-reader"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../__utils__/prepare/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/prepare during Limina migration."
+      },
+      {
+        "path": "../../config/parse-overrides/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/parse-overrides during Limina migration."
+      },
+      {
+        "path": "../../config/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/reader during Limina migration."
+      },
+      {
+        "path": "../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../crypto/object-hasher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../crypto/object-hasher during Limina migration."
+      },
+      {
+        "path": "../../installing/context/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../installing/context during Limina migration."
+      },
+      {
+        "path": "../../lockfile/fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/fs during Limina migration."
+      },
+      {
+        "path": "../../lockfile/settings-checker/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/settings-checker during Limina migration."
+      },
+      {
+        "path": "../../lockfile/verification/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/verification during Limina migration."
+      },
+      {
+        "path": "../../resolving/resolver-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/resolver-base during Limina migration."
+      },
+      {
+        "path": "../../workspace/project-manifest-writer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/project-manifest-writer during Limina migration."
+      },
+      {
+        "path": "../../workspace/projects-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/projects-reader during Limina migration."
+      },
+      {
+        "path": "../../workspace/state/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/state during Limina migration."
+      },
+      {
+        "path": "../../workspace/workspace-manifest-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/workspace-manifest-reader during Limina migration."
+      }
+    ]
+  }
 }

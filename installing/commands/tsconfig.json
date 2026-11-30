@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,153 +9,208 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../__utils__/assert-project"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../__utils__/prepare"
-    },
-    {
-      "path": "../../__utils__/test-fixtures"
-    },
-    {
-      "path": "../../__utils__/test-ipc-server"
-    },
-    {
-      "path": "../../building/after-install"
-    },
-    {
-      "path": "../../catalogs/types"
-    },
-    {
-      "path": "../../cli/command"
-    },
-    {
-      "path": "../../cli/common-cli-options-help"
-    },
-    {
-      "path": "../../cli/utils"
-    },
-    {
-      "path": "../../config/matcher"
-    },
-    {
-      "path": "../../config/pick-registry-for-package"
-    },
-    {
-      "path": "../../config/reader"
-    },
-    {
-      "path": "../../config/writer"
-    },
-    {
-      "path": "../../core/constants"
-    },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/logger"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../deps/inspection/outdated"
-    },
-    {
-      "path": "../../deps/path"
-    },
-    {
-      "path": "../../deps/status"
-    },
-    {
-      "path": "../../fs/graceful-fs"
-    },
-    {
-      "path": "../../fs/read-modules-dir"
-    },
-    {
-      "path": "../../global/commands"
-    },
-    {
-      "path": "../../hooks/pnpmfile"
-    },
-    {
-      "path": "../../lockfile/types"
-    },
-    {
-      "path": "../../pkg-manifest/reader"
-    },
-    {
-      "path": "../../pkg-manifest/utils"
-    },
-    {
-      "path": "../../resolving/parse-wanted-dependency"
-    },
-    {
-      "path": "../../resolving/resolver-base"
-    },
-    {
-      "path": "../../store/connection-manager"
-    },
-    {
-      "path": "../../store/controller"
-    },
-    {
-      "path": "../../store/index"
-    },
-    {
-      "path": "../../testing/command-defaults"
-    },
-    {
-      "path": "../../testing/mock-agent"
-    },
-    {
-      "path": "../../worker"
-    },
-    {
-      "path": "../../workspace/project-manifest-reader"
-    },
-    {
-      "path": "../../workspace/project-manifest-writer"
-    },
-    {
-      "path": "../../workspace/projects-filter"
-    },
-    {
-      "path": "../../workspace/projects-graph"
-    },
-    {
-      "path": "../../workspace/projects-reader"
-    },
-    {
-      "path": "../../workspace/projects-sorter"
-    },
-    {
-      "path": "../../workspace/root-finder"
-    },
-    {
-      "path": "../../workspace/state"
-    },
-    {
-      "path": "../../workspace/workspace-manifest-writer"
-    },
-    {
-      "path": "../context"
-    },
-    {
-      "path": "../dedupe/check"
-    },
-    {
-      "path": "../deps-installer"
-    },
-    {
-      "path": "../env-installer"
-    },
-    {
-      "path": "../modules-yaml"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../__utils__/assert-project/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/assert-project during Limina migration."
+      },
+      {
+        "path": "../../__utils__/prepare/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/prepare during Limina migration."
+      },
+      {
+        "path": "../../__utils__/test-fixtures/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/test-fixtures during Limina migration."
+      },
+      {
+        "path": "../../__utils__/test-ipc-server/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/test-ipc-server during Limina migration."
+      },
+      {
+        "path": "../../building/after-install/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../building/after-install during Limina migration."
+      },
+      {
+        "path": "../../catalogs/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../catalogs/types during Limina migration."
+      },
+      {
+        "path": "../../cli/command/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../cli/command during Limina migration."
+      },
+      {
+        "path": "../../cli/common-cli-options-help/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../cli/common-cli-options-help during Limina migration."
+      },
+      {
+        "path": "../../cli/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../cli/utils during Limina migration."
+      },
+      {
+        "path": "../../config/matcher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/matcher during Limina migration."
+      },
+      {
+        "path": "../../config/pick-registry-for-package/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/pick-registry-for-package during Limina migration."
+      },
+      {
+        "path": "../../config/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/reader during Limina migration."
+      },
+      {
+        "path": "../../config/writer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/writer during Limina migration."
+      },
+      {
+        "path": "../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../deps/inspection/outdated/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/inspection/outdated during Limina migration."
+      },
+      {
+        "path": "../../deps/path/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/path during Limina migration."
+      },
+      {
+        "path": "../../deps/status/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/status during Limina migration."
+      },
+      {
+        "path": "../../fs/graceful-fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fs/graceful-fs during Limina migration."
+      },
+      {
+        "path": "../../fs/read-modules-dir/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fs/read-modules-dir during Limina migration."
+      },
+      {
+        "path": "../../global/commands/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../global/commands during Limina migration."
+      },
+      {
+        "path": "../../hooks/pnpmfile/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../hooks/pnpmfile during Limina migration."
+      },
+      {
+        "path": "../../lockfile/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/types during Limina migration."
+      },
+      {
+        "path": "../../pkg-manifest/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../pkg-manifest/reader during Limina migration."
+      },
+      {
+        "path": "../../pkg-manifest/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../pkg-manifest/utils during Limina migration."
+      },
+      {
+        "path": "../../resolving/parse-wanted-dependency/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/parse-wanted-dependency during Limina migration."
+      },
+      {
+        "path": "../../resolving/resolver-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/resolver-base during Limina migration."
+      },
+      {
+        "path": "../../store/connection-manager/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/connection-manager during Limina migration."
+      },
+      {
+        "path": "../../store/controller/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/controller during Limina migration."
+      },
+      {
+        "path": "../../store/index/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/index during Limina migration."
+      },
+      {
+        "path": "../../testing/command-defaults/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../testing/command-defaults during Limina migration."
+      },
+      {
+        "path": "../../testing/mock-agent/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../testing/mock-agent during Limina migration."
+      },
+      {
+        "path": "../../worker/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../worker during Limina migration."
+      },
+      {
+        "path": "../../workspace/project-manifest-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/project-manifest-reader during Limina migration."
+      },
+      {
+        "path": "../../workspace/project-manifest-writer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/project-manifest-writer during Limina migration."
+      },
+      {
+        "path": "../../workspace/projects-filter/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/projects-filter during Limina migration."
+      },
+      {
+        "path": "../../workspace/projects-graph/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/projects-graph during Limina migration."
+      },
+      {
+        "path": "../../workspace/projects-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/projects-reader during Limina migration."
+      },
+      {
+        "path": "../../workspace/projects-sorter/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/projects-sorter during Limina migration."
+      },
+      {
+        "path": "../../workspace/root-finder/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/root-finder during Limina migration."
+      },
+      {
+        "path": "../../workspace/state/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/state during Limina migration."
+      },
+      {
+        "path": "../../workspace/workspace-manifest-writer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/workspace-manifest-writer during Limina migration."
+      },
+      {
+        "path": "../context/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../context during Limina migration."
+      },
+      {
+        "path": "../dedupe/check/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../dedupe/check during Limina migration."
+      },
+      {
+        "path": "../deps-installer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../deps-installer during Limina migration."
+      },
+      {
+        "path": "../env-installer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../env-installer during Limina migration."
+      },
+      {
+        "path": "../modules-yaml/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../modules-yaml during Limina migration."
+      }
+    ]
+  }
 }

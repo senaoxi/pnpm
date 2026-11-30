@@ -1,4 +1,5 @@
 {
+  "$schema": "../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,42 +9,60 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../building/pkg-requires-build"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../core/error"
-    },
-    {
-      "path": "../core/logger"
-    },
-    {
-      "path": "../core/types"
-    },
-    {
-      "path": "../crypto/integrity"
-    },
-    {
-      "path": "../fs/graceful-fs"
-    },
-    {
-      "path": "../fs/hard-link-dir"
-    },
-    {
-      "path": "../fs/symlink-dependency"
-    },
-    {
-      "path": "../store/cafs"
-    },
-    {
-      "path": "../store/cafs-types"
-    },
-    {
-      "path": "../store/create-cafs-store"
-    },
-    {
-      "path": "../store/index"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../building/pkg-requires-build/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../building/pkg-requires-build during Limina migration."
+      },
+      {
+        "path": "../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../core/error during Limina migration."
+      },
+      {
+        "path": "../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../core/logger during Limina migration."
+      },
+      {
+        "path": "../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../core/types during Limina migration."
+      },
+      {
+        "path": "../crypto/integrity/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../crypto/integrity during Limina migration."
+      },
+      {
+        "path": "../fs/graceful-fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../fs/graceful-fs during Limina migration."
+      },
+      {
+        "path": "../fs/hard-link-dir/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../fs/hard-link-dir during Limina migration."
+      },
+      {
+        "path": "../fs/symlink-dependency/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../fs/symlink-dependency during Limina migration."
+      },
+      {
+        "path": "../store/cafs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../store/cafs during Limina migration."
+      },
+      {
+        "path": "../store/cafs-types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../store/cafs-types during Limina migration."
+      },
+      {
+        "path": "../store/create-cafs-store/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../store/create-cafs-store during Limina migration."
+      },
+      {
+        "path": "../store/index/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../store/index during Limina migration."
+      }
+    ]
+  }
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,48 +9,68 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../__utils__/prepare"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../__utils__/test-fixtures"
-    },
-    {
-      "path": "../../catalogs/config"
-    },
-    {
-      "path": "../../catalogs/types"
-    },
-    {
-      "path": "../../core/constants"
-    },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../hooks/pnpmfile"
-    },
-    {
-      "path": "../../network/git-utils"
-    },
-    {
-      "path": "../../pkg-manifest/utils"
-    },
-    {
-      "path": "../../text/naming-cases"
-    },
-    {
-      "path": "../../workspace/project-manifest-reader"
-    },
-    {
-      "path": "../../workspace/workspace-manifest-reader"
-    },
-    {
-      "path": "../matcher"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../__utils__/prepare/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/prepare during Limina migration."
+      },
+      {
+        "path": "../../__utils__/test-fixtures/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/test-fixtures during Limina migration."
+      },
+      {
+        "path": "../../catalogs/config/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../catalogs/config during Limina migration."
+      },
+      {
+        "path": "../../catalogs/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../catalogs/types during Limina migration."
+      },
+      {
+        "path": "../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../hooks/pnpmfile/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../hooks/pnpmfile during Limina migration."
+      },
+      {
+        "path": "../../network/git-utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../network/git-utils during Limina migration."
+      },
+      {
+        "path": "../../pkg-manifest/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../pkg-manifest/utils during Limina migration."
+      },
+      {
+        "path": "../../text/naming-cases/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../text/naming-cases during Limina migration."
+      },
+      {
+        "path": "../../workspace/project-manifest-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/project-manifest-reader during Limina migration."
+      },
+      {
+        "path": "../../workspace/workspace-manifest-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/workspace-manifest-reader during Limina migration."
+      },
+      {
+        "path": "../matcher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../matcher during Limina migration."
+      }
+    ]
+  }
 }

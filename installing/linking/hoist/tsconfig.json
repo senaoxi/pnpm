@@ -1,4 +1,5 @@
 {
+  "$schema": "../../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,24 +9,36 @@
     "src/**/*.ts",
     "../../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../../bins/linker"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../../config/matcher"
-    },
-    {
-      "path": "../../../core/constants"
-    },
-    {
-      "path": "../../../core/core-loggers"
-    },
-    {
-      "path": "../../../core/logger"
-    },
-    {
-      "path": "../../../core/types"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../../bins/linker/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../bins/linker during Limina migration."
+      },
+      {
+        "path": "../../../config/matcher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../config/matcher during Limina migration."
+      },
+      {
+        "path": "../../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../../core/core-loggers/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/core-loggers during Limina migration."
+      },
+      {
+        "path": "../../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/types during Limina migration."
+      }
+    ]
+  }
 }

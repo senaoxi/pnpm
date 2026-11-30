@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,15 +9,24 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/error"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../fetching/types"
-    },
-    {
-      "path": "../hash"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../fetching/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fetching/types during Limina migration."
+      },
+      {
+        "path": "../hash/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../hash during Limina migration."
+      }
+    ]
+  }
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,42 +9,60 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../__utils__/prepare"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../cli/utils"
-    },
-    {
-      "path": "../../config/pick-registry-for-package"
-    },
-    {
-      "path": "../../config/reader"
-    },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../network/auth-header"
-    },
-    {
-      "path": "../../network/fetch"
-    },
-    {
-      "path": "../../releasing/commands"
-    },
-    {
-      "path": "../../resolving/registry/types"
-    },
-    {
-      "path": "../../testing/command-defaults"
-    },
-    {
-      "path": "../../testing/mock-agent"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../__utils__/prepare/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/prepare during Limina migration."
+      },
+      {
+        "path": "../../cli/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../cli/utils during Limina migration."
+      },
+      {
+        "path": "../../config/pick-registry-for-package/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/pick-registry-for-package during Limina migration."
+      },
+      {
+        "path": "../../config/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/reader during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../network/auth-header/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../network/auth-header during Limina migration."
+      },
+      {
+        "path": "../../network/fetch/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../network/fetch during Limina migration."
+      },
+      {
+        "path": "../../releasing/commands/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../releasing/commands during Limina migration."
+      },
+      {
+        "path": "../../resolving/registry/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/registry/types during Limina migration."
+      },
+      {
+        "path": "../../testing/command-defaults/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../testing/command-defaults during Limina migration."
+      },
+      {
+        "path": "../../testing/mock-agent/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../testing/mock-agent during Limina migration."
+      }
+    ]
+  }
 }

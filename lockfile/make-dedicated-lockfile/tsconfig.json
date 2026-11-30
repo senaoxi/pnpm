@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,33 +9,48 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../__utils__/test-fixtures"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/logger"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../releasing/exportable-manifest"
-    },
-    {
-      "path": "../../workspace/project-manifest-reader"
-    },
-    {
-      "path": "../../workspace/root-finder"
-    },
-    {
-      "path": "../fs"
-    },
-    {
-      "path": "../pruner"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../__utils__/test-fixtures/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/test-fixtures during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../releasing/exportable-manifest/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../releasing/exportable-manifest during Limina migration."
+      },
+      {
+        "path": "../../workspace/project-manifest-reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/project-manifest-reader during Limina migration."
+      },
+      {
+        "path": "../../workspace/root-finder/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../workspace/root-finder during Limina migration."
+      },
+      {
+        "path": "../fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../fs during Limina migration."
+      },
+      {
+        "path": "../pruner/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../pruner during Limina migration."
+      }
+    ]
+  }
 }

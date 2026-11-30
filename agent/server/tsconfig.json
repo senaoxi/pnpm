@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,36 +9,52 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/logger"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../installing/client"
-    },
-    {
-      "path": "../../installing/deps-installer"
-    },
-    {
-      "path": "../../lockfile/fs"
-    },
-    {
-      "path": "../../lockfile/types"
-    },
-    {
-      "path": "../../store/cafs"
-    },
-    {
-      "path": "../../store/controller"
-    },
-    {
-      "path": "../../store/index"
-    },
-    {
-      "path": "../client"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../installing/client/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../installing/client during Limina migration."
+      },
+      {
+        "path": "../../installing/deps-installer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../installing/deps-installer during Limina migration."
+      },
+      {
+        "path": "../../lockfile/fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/fs during Limina migration."
+      },
+      {
+        "path": "../../lockfile/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/types during Limina migration."
+      },
+      {
+        "path": "../../store/cafs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/cafs during Limina migration."
+      },
+      {
+        "path": "../../store/controller/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/controller during Limina migration."
+      },
+      {
+        "path": "../../store/index/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/index during Limina migration."
+      },
+      {
+        "path": "../client/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../client during Limina migration."
+      }
+    ]
+  }
 }

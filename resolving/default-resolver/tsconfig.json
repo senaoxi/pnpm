@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,57 +9,80 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/error"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../engine/runtime/bun-resolver"
-    },
-    {
-      "path": "../../engine/runtime/deno-resolver"
-    },
-    {
-      "path": "../../engine/runtime/node-resolver"
-    },
-    {
-      "path": "../../fetching/fetcher-base"
-    },
-    {
-      "path": "../../fetching/tarball-fetcher"
-    },
-    {
-      "path": "../../fetching/types"
-    },
-    {
-      "path": "../../hooks/types"
-    },
-    {
-      "path": "../../network/fetch"
-    },
-    {
-      "path": "../../store/cafs-types"
-    },
-    {
-      "path": "../../testing/mock-agent"
-    },
-    {
-      "path": "../git-resolver"
-    },
-    {
-      "path": "../local-resolver"
-    },
-    {
-      "path": "../npm-resolver"
-    },
-    {
-      "path": "../resolver-base"
-    },
-    {
-      "path": "../tarball-resolver"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../engine/runtime/bun-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../engine/runtime/bun-resolver during Limina migration."
+      },
+      {
+        "path": "../../engine/runtime/deno-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../engine/runtime/deno-resolver during Limina migration."
+      },
+      {
+        "path": "../../engine/runtime/node-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../engine/runtime/node-resolver during Limina migration."
+      },
+      {
+        "path": "../../fetching/fetcher-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fetching/fetcher-base during Limina migration."
+      },
+      {
+        "path": "../../fetching/tarball-fetcher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fetching/tarball-fetcher during Limina migration."
+      },
+      {
+        "path": "../../fetching/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fetching/types during Limina migration."
+      },
+      {
+        "path": "../../hooks/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../hooks/types during Limina migration."
+      },
+      {
+        "path": "../../network/fetch/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../network/fetch during Limina migration."
+      },
+      {
+        "path": "../../store/cafs-types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/cafs-types during Limina migration."
+      },
+      {
+        "path": "../../testing/mock-agent/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../testing/mock-agent during Limina migration."
+      },
+      {
+        "path": "../git-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../git-resolver during Limina migration."
+      },
+      {
+        "path": "../local-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../local-resolver during Limina migration."
+      },
+      {
+        "path": "../npm-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../npm-resolver during Limina migration."
+      },
+      {
+        "path": "../resolver-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../resolver-base during Limina migration."
+      },
+      {
+        "path": "../tarball-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../tarball-resolver during Limina migration."
+      }
+    ]
+  }
 }

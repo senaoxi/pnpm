@@ -1,4 +1,5 @@
 {
+  "$schema": "../../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,9 +9,16 @@
     "src/**/*.ts",
     "../../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../../cli/meta"
-    }
-  ]
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
+    },
+    "implicitRefs": [
+      {
+        "path": "../../../cli/meta/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../cli/meta during Limina migration."
+      }
+    ]
+  }
 }

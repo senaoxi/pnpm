@@ -1,4 +1,5 @@
 {
+  "$schema": "../../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,12 +9,20 @@
     "src/**/*.ts",
     "../../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../../text/tree-renderer"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../types"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../../text/tree-renderer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../text/tree-renderer during Limina migration."
+      },
+      {
+        "path": "../types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../types during Limina migration."
+      }
+    ]
+  }
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,18 +9,28 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../installing/client"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../store/controller"
-    },
-    {
-      "path": "../../store/controller-types"
-    },
-    {
-      "path": "../../store/index"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../installing/client/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../installing/client during Limina migration."
+      },
+      {
+        "path": "../../store/controller/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/controller during Limina migration."
+      },
+      {
+        "path": "../../store/controller-types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/controller-types during Limina migration."
+      },
+      {
+        "path": "../../store/index/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/index during Limina migration."
+      }
+    ]
+  }
 }

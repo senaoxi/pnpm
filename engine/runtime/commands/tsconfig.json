@@ -1,4 +1,5 @@
 {
+  "$schema": "../../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,27 +9,40 @@
     "src/**/*.ts",
     "../../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../../cli/utils"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../../config/reader"
-    },
-    {
-      "path": "../../../core/error"
-    },
-    {
-      "path": "../../../core/logger"
-    },
-    {
-      "path": "../../../exec/pnpm-cli-runner"
-    },
-    {
-      "path": "../../../network/fetch"
-    },
-    {
-      "path": "../node-resolver"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../../cli/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../cli/utils during Limina migration."
+      },
+      {
+        "path": "../../../config/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../config/reader during Limina migration."
+      },
+      {
+        "path": "../../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/error during Limina migration."
+      },
+      {
+        "path": "../../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../../exec/pnpm-cli-runner/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../exec/pnpm-cli-runner during Limina migration."
+      },
+      {
+        "path": "../../../network/fetch/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../../network/fetch during Limina migration."
+      },
+      {
+        "path": "../node-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../node-resolver during Limina migration."
+      }
+    ]
+  }
 }

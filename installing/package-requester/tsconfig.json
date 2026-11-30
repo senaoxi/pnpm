@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,66 +9,92 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../__utils__/test-fixtures"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../config/package-is-installable"
-    },
-    {
-      "path": "../../core/core-loggers"
-    },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/logger"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../deps/path"
-    },
-    {
-      "path": "../../fetching/fetcher-base"
-    },
-    {
-      "path": "../../fetching/pick-fetcher"
-    },
-    {
-      "path": "../../fs/graceful-fs"
-    },
-    {
-      "path": "../../hooks/types"
-    },
-    {
-      "path": "../../resolving/resolver-base"
-    },
-    {
-      "path": "../../store/cafs"
-    },
-    {
-      "path": "../../store/cafs-types"
-    },
-    {
-      "path": "../../store/controller-types"
-    },
-    {
-      "path": "../../store/create-cafs-store"
-    },
-    {
-      "path": "../../store/index"
-    },
-    {
-      "path": "../../testing/mock-agent"
-    },
-    {
-      "path": "../../worker"
-    },
-    {
-      "path": "../client"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../__utils__/test-fixtures/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/test-fixtures during Limina migration."
+      },
+      {
+        "path": "../../config/package-is-installable/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/package-is-installable during Limina migration."
+      },
+      {
+        "path": "../../core/core-loggers/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/core-loggers during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/logger/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/logger during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../deps/path/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/path during Limina migration."
+      },
+      {
+        "path": "../../fetching/fetcher-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fetching/fetcher-base during Limina migration."
+      },
+      {
+        "path": "../../fetching/pick-fetcher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fetching/pick-fetcher during Limina migration."
+      },
+      {
+        "path": "../../fs/graceful-fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fs/graceful-fs during Limina migration."
+      },
+      {
+        "path": "../../hooks/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../hooks/types during Limina migration."
+      },
+      {
+        "path": "../../resolving/resolver-base/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/resolver-base during Limina migration."
+      },
+      {
+        "path": "../../store/cafs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/cafs during Limina migration."
+      },
+      {
+        "path": "../../store/cafs-types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/cafs-types during Limina migration."
+      },
+      {
+        "path": "../../store/controller-types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/controller-types during Limina migration."
+      },
+      {
+        "path": "../../store/create-cafs-store/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/create-cafs-store during Limina migration."
+      },
+      {
+        "path": "../../store/index/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/index during Limina migration."
+      },
+      {
+        "path": "../../testing/mock-agent/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../testing/mock-agent during Limina migration."
+      },
+      {
+        "path": "../../worker/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../worker during Limina migration."
+      },
+      {
+        "path": "../client/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../client during Limina migration."
+      }
+    ]
+  }
 }

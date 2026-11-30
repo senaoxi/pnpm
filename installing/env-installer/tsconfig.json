@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,75 +9,104 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../__utils__/prepare"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../config/pick-registry-for-package"
-    },
-    {
-      "path": "../../config/writer"
-    },
-    {
-      "path": "../../core/constants"
-    },
-    {
-      "path": "../../core/core-loggers"
-    },
-    {
-      "path": "../../core/error"
-    },
-    {
-      "path": "../../core/types"
-    },
-    {
-      "path": "../../deps/graph-hasher"
-    },
-    {
-      "path": "../../fs/read-modules-dir"
-    },
-    {
-      "path": "../../lockfile/fs"
-    },
-    {
-      "path": "../../lockfile/pruner"
-    },
-    {
-      "path": "../../lockfile/types"
-    },
-    {
-      "path": "../../lockfile/utils"
-    },
-    {
-      "path": "../../network/auth-header"
-    },
-    {
-      "path": "../../network/fetch"
-    },
-    {
-      "path": "../../pkg-manifest/reader"
-    },
-    {
-      "path": "../../resolving/npm-resolver"
-    },
-    {
-      "path": "../../resolving/parse-wanted-dependency"
-    },
-    {
-      "path": "../../store/controller"
-    },
-    {
-      "path": "../../store/controller-types"
-    },
-    {
-      "path": "../../testing/temp-store"
-    },
-    {
-      "path": "../../worker"
-    },
-    {
-      "path": "../deps-resolver"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../__utils__/prepare/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../__utils__/prepare during Limina migration."
+      },
+      {
+        "path": "../../config/pick-registry-for-package/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/pick-registry-for-package during Limina migration."
+      },
+      {
+        "path": "../../config/writer/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../config/writer during Limina migration."
+      },
+      {
+        "path": "../../core/constants/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/constants during Limina migration."
+      },
+      {
+        "path": "../../core/core-loggers/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/core-loggers during Limina migration."
+      },
+      {
+        "path": "../../core/error/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/error during Limina migration."
+      },
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../deps/graph-hasher/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../deps/graph-hasher during Limina migration."
+      },
+      {
+        "path": "../../fs/read-modules-dir/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../fs/read-modules-dir during Limina migration."
+      },
+      {
+        "path": "../../lockfile/fs/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/fs during Limina migration."
+      },
+      {
+        "path": "../../lockfile/pruner/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/pruner during Limina migration."
+      },
+      {
+        "path": "../../lockfile/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/types during Limina migration."
+      },
+      {
+        "path": "../../lockfile/utils/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../lockfile/utils during Limina migration."
+      },
+      {
+        "path": "../../network/auth-header/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../network/auth-header during Limina migration."
+      },
+      {
+        "path": "../../network/fetch/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../network/fetch during Limina migration."
+      },
+      {
+        "path": "../../pkg-manifest/reader/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../pkg-manifest/reader during Limina migration."
+      },
+      {
+        "path": "../../resolving/npm-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/npm-resolver during Limina migration."
+      },
+      {
+        "path": "../../resolving/parse-wanted-dependency/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/parse-wanted-dependency during Limina migration."
+      },
+      {
+        "path": "../../store/controller/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/controller during Limina migration."
+      },
+      {
+        "path": "../../store/controller-types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../store/controller-types during Limina migration."
+      },
+      {
+        "path": "../../testing/temp-store/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../testing/temp-store during Limina migration."
+      },
+      {
+        "path": "../../worker/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../worker during Limina migration."
+      },
+      {
+        "path": "../deps-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../deps-resolver during Limina migration."
+      }
+    ]
+  }
 }

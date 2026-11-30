@@ -1,4 +1,5 @@
 {
+  "$schema": "../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
     "outDir": "lib",
@@ -8,15 +9,24 @@
     "src/**/*.ts",
     "../../__typings__/**/*.d.ts"
   ],
-  "references": [
-    {
-      "path": "../../core/types"
+  "liminaOptions": {
+    "outputs": {
+      "outDir": "./lib",
+      "rootDir": "./src"
     },
-    {
-      "path": "../../resolving/npm-resolver"
-    },
-    {
-      "path": "../range-resolver"
-    }
-  ]
+    "implicitRefs": [
+      {
+        "path": "../../core/types/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../core/types during Limina migration."
+      },
+      {
+        "path": "../../resolving/npm-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../../resolving/npm-resolver during Limina migration."
+      },
+      {
+        "path": "../range-resolver/tsconfig.json",
+        "reason": "Preserved native TypeScript reference ../range-resolver during Limina migration."
+      }
+    ]
+  }
 }
