@@ -2,13 +2,13 @@
   "$schema": "../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
+    "types": ["node", "../__typings__/index"],
     "outDir": "lib",
     "rootDir": "src",
     "module": "nodenext"
   },
   "include": [
-    "src/**/*.ts",
-    "../typings/**/*.d.ts"
+    "src/**/*.ts"
   ],
   "liminaOptions": {
     "implicitRefs": [

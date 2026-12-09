@@ -1,14 +1,14 @@
 {
   "extends": "../tsconfig.json",
   "compilerOptions": {
+    "types": ["node", "../../../../__typings__/index"],
     "noEmit": false,
     "outDir": "../node_modules/.test.lib",
     "rootDir": "..",
     "isolatedModules": true
   },
   "include": [
-    "**/*.ts",
-    "../../../../__typings__/**/*.d.ts"
+    "**/*.ts"
   ],
   "references": [
     {

@@ -224,15 +224,13 @@ async function updateTSConfig (
     await writeJsonFile(path.join(dir, 'test/tsconfig.json'), {
       extends: '../tsconfig.json',
       compilerOptions: {
+        types: ['node', normalizePath(path.relative(testDir, path.join(context.workspaceDir, '__typings__/index')))],
         noEmit: false,
         outDir: '../node_modules/.test.lib',
         rootDir: '..',
         isolatedModules: true,
       },
-      include: [
-        '**/*.ts',
-        normalizePath(path.relative(testDir, path.join(context.workspaceDir, '__typings__/**/*.d.ts'))),
-      ],
+      include: ['**/*.ts'],
       references: (tsConfig as any)?.compilerOptions?.composite === false // eslint-disable-line
         // If composite is explicitly set to false, we can't add the main
         // tsconfig.json as a project reference. Only composite enabled projects
@@ -269,7 +267,6 @@ async function updateTSConfig (
       include: [
         'src/**/*.ts',
         'test/**/*.ts',
-        normalizePath(path.relative(dir, path.join(context.workspaceDir, '__typings__/**/*.d.ts'))),
       ],
     }, { indent: 2 }),
   ])

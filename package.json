@@ -2,6 +2,7 @@
   "name": "monorepo-root",
   "private": true,
   "scripts": {
+    "check": "limina check",
     "bump": "node __utils__/scripts/src/bump.ts && pn update-manifests",
     "changeset": "changeset",
     "prepare": "husky",
@@ -26,8 +27,7 @@
     "copy-artifacts": "node __utils__/scripts/src/copy-artifacts.ts",
     "make-release-description": "pn --filter=@pnpm/get-release-text run write-release-text",
     "release": "pn --filter=@pnpm/exe run build-artifacts && pn --filter=@pnpm/exe publish --tag=next-11 --access=public --provenance && pn publish --filter=!pnpm --filter=!@pnpm/exe --access=public --provenance && pn publish --filter=pnpm --tag=next-11 --access=public --provenance",
-    "dev-setup": "pn -C=./pnpm/dev link -g",
-    "limina:build": "limina checker build"
+    "dev-setup": "pn -C=./pnpm/dev link -g"
   },
   "devDependencies": {
     "@changesets/cli": "catalog:",
@@ -53,8 +53,8 @@
     "jest": "catalog:",
     "keyv": "catalog:",
     "lcov-result-merger": "catalog:",
-    "limina": "link:../limina/packages/limina/dist",
-    "limina-migrate": "link:../limina/packages/migrate/dist",
+    "limina": "https://pkg.pr.new/senaoxi/limina@0c28927",
+    "limina-migrate": "https://pkg.pr.new/senaoxi/limina/limina-migrate@0c28927",
     "rimraf": "catalog:",
     "shx": "catalog:",
     "typescript": "catalog:",

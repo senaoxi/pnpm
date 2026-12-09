@@ -2,14 +2,14 @@
   "$schema": "../../../node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
+    "types": ["node", "../../../__typings__/index"],
     "moduleResolution": "node16",
     "module": "Node16",
     "outDir": "lib",
     "rootDir": "src"
   },
   "include": [
-    "src/**/*.ts",
-    "../../../__typings__/**/*.d.ts"
+    "src/**/*.ts"
   ],
   "liminaOptions": {
     "outputs": {

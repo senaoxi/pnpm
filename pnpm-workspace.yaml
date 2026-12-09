@@ -389,7 +389,7 @@ minimumReleaseAgeExclude:
   - write-json5-file
   - write-yaml-file
 
-nodeVersion: 22.13.0
+nodeVersion: 22.22.3
 
 optimisticRepeatInstall: true
 

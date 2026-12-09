@@ -2,13 +2,13 @@
   "$schema": "./node_modules/limina/schemas/tsconfig-schema.json",
   "extends": "@pnpm/tsconfig",
   "compilerOptions": {
+    "types": ["node", "./__typings__/index"],
     "outDir": "lib",
     "rootDir": "src"
   },
   "include": [
     ".meta-updater/**/*.ts",
     "**/src/**/*.ts",
-    "**/test/**/*.ts",
-    "typings/**/*.d.ts"
+    "**/test/**/*.ts"
   ]
 }
