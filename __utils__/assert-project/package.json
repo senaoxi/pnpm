@@ -57,5 +57,16 @@
     "js-yaml": "catalog:",
     "read-yaml-file": "catalog:",
     "write-package": "catalog:"
+  },
+  "exports": {
+    ".": {
+      "@pnpm/source": "./src/index.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./lib/index.js"
+    }
   }
 }

@@ -41,5 +41,16 @@
     "@pnpm/assert-store": "workspace:*",
     "@pnpm/constants": "workspace:*",
     "@types/node": "catalog:"
+  },
+  "exports": {
+    ".": {
+      "@pnpm/source": "./src/index.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./lib/index.js"
+    }
   }
 }

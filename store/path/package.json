@@ -17,7 +17,10 @@
   "type": "module",
   "main": "lib/index.js",
   "exports": {
-    ".": "./lib/index.js"
+    ".": {
+      "@pnpm/source": "./src/index.ts",
+      "default": "./lib/index.js"
+    }
   },
   "files": [
     "lib",
@@ -55,5 +58,10 @@
   "jest": {
     "preset": "@pnpm/jest-config"
   },
-  "typings": "lib/index.d.ts"
+  "typings": "lib/index.d.ts",
+  "publishConfig": {
+    "exports": {
+      ".": "./lib/index.js"
+    }
+  }
 }

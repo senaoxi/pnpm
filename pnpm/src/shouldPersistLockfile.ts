@@ -12,7 +12,7 @@ import semver from 'semver'
  *   manifest itself, so the lockfile entry would only add churn — and the
  *   quiet behavior keeps the v10 → v11 transition painless.
  */
-export function shouldPersistLockfile (pm: Pick<WantedPackageManager, 'version' | 'fromDevEngines'>): boolean {
+export function shouldPersistLockfile (pm: Partial<Pick<WantedPackageManager, 'version' | 'fromDevEngines'>>): boolean {
   if (pm.fromDevEngines === true) return true
   if (pm.version == null || semver.valid(pm.version) == null) return false
   return semver.major(pm.version) >= 12

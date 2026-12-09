@@ -2,6 +2,7 @@
   "name": "monorepo-root",
   "private": true,
   "scripts": {
+    "build": "limina build pnpm/tsconfig.json",
     "check": "limina check",
     "bump": "node __utils__/scripts/src/bump.ts && pn update-manifests",
     "changeset": "changeset",

@@ -7,7 +7,7 @@ import { depPathToFilename, refToRelative } from '@pnpm/deps.path'
 import type { PackageSnapshots, ProjectSnapshot } from '@pnpm/lockfile.fs'
 import type { DepPath, ProjectId } from '@pnpm/types'
 
-import { buildDependentsTree } from '../lib/buildDependentsTree.js'
+import { buildDependentsTree } from '../src/buildDependentsTree.js'
 
 function refToRelativeOrThrow (reference: string, pkgName: string): DepPath {
   const relative = refToRelative(reference, pkgName)

@@ -1,6 +1,6 @@
 import { expect, test } from '@jest/globals'
 
-import { checkEngine } from '../lib/checkEngine.js'
+import { checkEngine } from '../src/checkEngine.js'
 
 const packageId = 'registry.npmjs.org/foo/1.0.0'
 

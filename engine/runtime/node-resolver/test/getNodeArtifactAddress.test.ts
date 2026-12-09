@@ -1,6 +1,6 @@
 import { expect, test } from '@jest/globals'
 
-import { getNodeArtifactAddress } from '../lib/getNodeArtifactAddress.js'
+import { getNodeArtifactAddress } from '../src/getNodeArtifactAddress.js'
 
 test.each([
   [

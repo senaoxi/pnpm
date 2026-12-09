@@ -1,6 +1,6 @@
 import { expect, test } from '@jest/globals'
 
-import { convertToLockfileFile, convertToLockfileObject } from '../lib/lockfileFormatConverters.js'
+import { convertToLockfileFile, convertToLockfileObject } from '../src/lockfileFormatConverters.js'
 
 test('convertToLockfileFile()', () => {
   const lockfileV5 = {

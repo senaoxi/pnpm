@@ -11,7 +11,7 @@ jest.unstable_mockModule('execa', () => ({
   })),
 }))
 
-const { getSystemNodeVersionNonCached } = await import('../lib/index.js')
+const { getSystemNodeVersionNonCached } = await import('../src/index.js')
 const execa = await import('execa')
 
 test('getSystemNodeVersion() executed from an executable pnpm CLI', () => {

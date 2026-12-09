@@ -4,7 +4,7 @@ import { WANTED_LOCKFILE } from '@pnpm/constants'
 jest.unstable_mockModule('@pnpm/network.git-utils', () => ({ getCurrentBranch: jest.fn() }))
 
 const { getCurrentBranch } = await import('@pnpm/network.git-utils')
-const { getWantedLockfileName } = await import('../lib/lockfileName.js')
+const { getWantedLockfileName } = await import('../src/lockfileName.js')
 
 describe('lockfileName', () => {
   afterEach(() => {

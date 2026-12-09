@@ -18,5 +18,16 @@
     "pnpm",
     "pnpm11"
   ],
-  "repository": "https://github.com/pnpm/pnpm/tree/main/__utils__/prepare-temp-dir"
+  "repository": "https://github.com/pnpm/pnpm/tree/main/__utils__/prepare-temp-dir",
+  "exports": {
+    ".": {
+      "@pnpm/source": "./src/index.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./lib/index.js"
+    }
+  }
 }

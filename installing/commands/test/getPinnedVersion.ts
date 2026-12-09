@@ -1,6 +1,6 @@
 import { expect, test } from '@jest/globals'
 
-import { getPinnedVersion } from '../lib/getPinnedVersion.js'
+import { getPinnedVersion } from '../src/getPinnedVersion.js'
 
 test('getPinnedVersion()', () => {
   expect(getPinnedVersion({ saveExact: true })).toBe('patch')

@@ -1,6 +1,6 @@
 import { expect, test } from '@jest/globals'
 
-import { replaceVersionInBareSpecifier } from '../lib/replaceVersionInBareSpecifier.js'
+import { replaceVersionInBareSpecifier } from '../src/replaceVersionInBareSpecifier.js'
 
 test('replaceVersionInBareSpecifier()', () => {
   expect(replaceVersionInBareSpecifier('^1.0.0', '1.1.0')).toBe('1.1.0')

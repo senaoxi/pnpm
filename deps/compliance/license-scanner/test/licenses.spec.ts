@@ -7,16 +7,16 @@ import { LOCKFILE_VERSION } from '@pnpm/constants'
 import type { LockfileObject } from '@pnpm/lockfile.fs'
 import type { DepPath, ProjectId, ProjectManifest, Registries } from '@pnpm/types'
 
-import type { GetPackageInfoOptions, PackageInfo } from '../lib/getPkgInfo.js'
-import type { LicensePackage } from '../lib/licenses.js'
+import type { GetPackageInfoOptions, PackageInfo } from '../src/getPkgInfo.js'
+import type { LicensePackage } from '../src/licenses.js'
 
 const tmpStoreDir = fs.mkdtempSync(path.join(os.tmpdir(), 'pnpm-license-spec-'))
 afterAll(() => {
   fs.rmSync(tmpStoreDir, { recursive: true, force: true })
 })
 
-const actualModule = await import('../lib/getPkgInfo.js')
-jest.unstable_mockModule('../lib/getPkgInfo.js', () => {
+const actualModule = await import('../src/getPkgInfo.js')
+jest.unstable_mockModule('../src/getPkgInfo.js', () => {
   return {
     ...actualModule,
     getPkgInfo: async (pkg: PackageInfo, _opts: GetPackageInfoOptions): Promise<

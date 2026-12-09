@@ -17,7 +17,7 @@ import type { WorkspaceState } from '@pnpm/workspace.state'
   }))
 }
 {
-  const original = await import('../lib/safeStat.js')
+  const original = await import('../src/safeStat.js')
   jest.unstable_mockModule('../lib/safeStat', () => ({
     ...original,
     safeStatSync: jest.fn(),
@@ -25,7 +25,7 @@ import type { WorkspaceState } from '@pnpm/workspace.state'
   }))
 }
 {
-  const original = await import('../lib/statManifestFile.js')
+  const original = await import('../src/statManifestFile.js')
   jest.unstable_mockModule('../lib/statManifestFile', () => ({
     ...original,
     statManifestFile: jest.fn(),
@@ -43,8 +43,8 @@ import type { WorkspaceState } from '@pnpm/workspace.state'
 const { checkDepsStatus } = await import('@pnpm/deps.status')
 const { loadWorkspaceState } = await import('@pnpm/workspace.state')
 const lockfileFs = await import('@pnpm/lockfile.fs')
-const fsUtils = await import('../lib/safeStat.js')
-const statManifestFileUtils = await import('../lib/statManifestFile.js')
+const fsUtils = await import('../src/safeStat.js')
+const statManifestFileUtils = await import('../src/statManifestFile.js')
 
 describe('checkDepsStatus - settings change detection', () => {
   beforeEach(() => {

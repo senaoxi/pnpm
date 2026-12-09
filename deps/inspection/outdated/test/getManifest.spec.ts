@@ -2,7 +2,7 @@ import { expect, jest, test } from '@jest/globals'
 import type { ResolveFunction } from '@pnpm/installing.client'
 import type { PkgResolutionId, TarballResolution } from '@pnpm/resolving.resolver-base'
 
-import { getManifest } from '../lib/createManifestGetter.js'
+import { getManifest } from '../src/createManifestGetter.js'
 
 test('getManifest()', async () => {
   const opts = {

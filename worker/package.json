@@ -18,8 +18,14 @@
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "exports": {
-    ".": "./lib/index.js",
-    "./start": "./lib/start.js"
+    ".": {
+      "@pnpm/source": "./src/index.ts",
+      "default": "./lib/index.js"
+    },
+    "./start": {
+      "@pnpm/source": "./src/start.ts",
+      "default": "./lib/start.js"
+    }
   },
   "files": [
     "lib",
@@ -64,5 +70,11 @@
   },
   "jest": {
     "preset": "@pnpm/jest-config"
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./lib/index.js",
+      "./start": "./lib/start.js"
+    }
   }
 }

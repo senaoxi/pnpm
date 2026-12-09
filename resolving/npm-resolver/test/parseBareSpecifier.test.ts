@@ -4,7 +4,7 @@ import {
   type NamedRegistryPackageSpec,
   parseBareSpecifier,
   parseNamedRegistrySpecifierToRegistryPackageSpec,
-} from '../lib/parseBareSpecifier.js'
+} from '../src/parseBareSpecifier.js'
 
 const GH_ALIASES: ReadonlySet<string> = new Set(['gh'])
 const DEFAULT_TAG = 'latest'

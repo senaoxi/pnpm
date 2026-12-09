@@ -7,7 +7,7 @@ import { temporaryDirectory } from 'tempy'
 import {
   extractMainDocument,
   streamReadFirstYamlDocument,
-} from '../lib/yamlDocuments.js'
+} from '../src/yamlDocuments.js'
 
 describe('streamReadFirstYamlDocument', () => {
   test('returns the first document content from a two-document file', async () => {

@@ -1,7 +1,7 @@
 import { expect, test } from '@jest/globals'
 import type { PackageResponse } from '@pnpm/store.controller-types'
 
-import { getManifestFromResponse, type WantedDependency } from '../lib/resolveDependencies.js'
+import { getManifestFromResponse, type WantedDependency } from '../src/resolveDependencies.js'
 
 test('getManifestFromResponse returns manifest from pkgResponse when available', () => {
   const pkgResponse = {

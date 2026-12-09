@@ -1,6 +1,6 @@
 import { afterEach, expect, test } from '@jest/globals'
 
-import { getOptionsFromPnpmSettings } from '../lib/getOptionsFromRootManifest.js'
+import { getOptionsFromPnpmSettings } from '../src/getOptionsFromRootManifest.js'
 
 const ORIGINAL_ENV = process.env
 

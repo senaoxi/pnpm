@@ -42,5 +42,16 @@
   "devDependencies": {
     "@pnpm/test-fixtures": "workspace:*",
     "@types/fs-extra": "catalog:"
+  },
+  "exports": {
+    ".": {
+      "@pnpm/source": "./src/index.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./lib/index.js"
+    }
   }
 }

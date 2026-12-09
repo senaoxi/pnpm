@@ -7,7 +7,7 @@ import type { PackageFilesIndex } from '@pnpm/store.cafs'
 import { gitHostedStoreIndexKey, StoreIndex, storeIndexKey } from '@pnpm/store.index'
 import type { DepPath } from '@pnpm/types'
 
-import { getPkgMetadata } from '../lib/getPkgMetadata.js'
+import { getPkgMetadata } from '../src/getPkgMetadata.js'
 
 const DEFAULT_REGISTRIES = {
   default: 'https://registry.npmjs.org/',

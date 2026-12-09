@@ -7,9 +7,9 @@ import type {
   ProjectRootDir,
 } from '@pnpm/types'
 
-import type { NodeId } from '../lib/nextNodeId.js'
-import type { DependenciesTreeNode, PeerDependencies } from '../lib/resolveDependencies.js'
-import { type PartialResolvedPackage, resolvePeers } from '../lib/resolvePeers.js'
+import type { NodeId } from '../src/nextNodeId.js'
+import type { DependenciesTreeNode, PeerDependencies } from '../src/resolveDependencies.js'
+import { type PartialResolvedPackage, resolvePeers } from '../src/resolvePeers.js'
 
 test('resolve peer dependencies of cyclic dependencies', async () => {
   const fooPkg = {

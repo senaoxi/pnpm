@@ -422,6 +422,26 @@ async function updateManifest (workspaceDir: string, manifest: ProjectManifest, 
       },
     })
   }
+  const hasSrcIndex = manifest.name !== CLI_PKG_NAME && fs.existsSync(path.join(dir, 'src/index.ts'))
+  const exportsField: Record<string, string | Record<string, string>> = {
+    ...(typeof manifest.exports === 'object' && manifest.exports !== null ? manifest.exports as Record<string, string | Record<string, string>> : {}),
+    '.': manifest.name === 'pnpm'
+      ? './package.json'
+      : hasSrcIndex
+        ? {
+            '@pnpm/source': './src/index.ts',
+            default: './lib/index.js',
+          }
+        : './lib/index.js',
+  }
+  const publishExports: Record<string, string> | undefined = hasSrcIndex
+    ? Object.fromEntries(
+        Object.entries(exportsField).map(([key, value]) => [
+          key,
+          typeof value === 'string' ? value : value.default,
+        ])
+      )
+    : undefined
   return sortKeysInManifest({
     ...manifest,
     type: 'module',
@@ -435,10 +455,15 @@ async function updateManifest (workspaceDir: string, manifest: ProjectManifest, 
     license: 'MIT',
     repository,
     scripts,
-    exports: {
-      ...manifest.exports,
-      '.': manifest.name === 'pnpm' ? './package.json' : './lib/index.js',
-    },
+    exports: exportsField as unknown as ProjectManifest['exports'],
+    ...(publishExports
+      ? {
+          publishConfig: {
+            ...manifest.publishConfig,
+            exports: publishExports,
+          },
+        }
+      : {}),
   })
 }
 

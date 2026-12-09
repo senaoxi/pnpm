@@ -11,7 +11,7 @@ jest.mock('detect-libc', () => {
   }
 })
 
-const { checkPlatform } = await import('../lib/checkPlatform.js')
+const { checkPlatform } = await import('../src/checkPlatform.js')
 
 const originalPlatform = Object.getOwnPropertyDescriptor(process, 'platform')!
 const originalArch = Object.getOwnPropertyDescriptor(process, 'arch')!

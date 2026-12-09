@@ -3,6 +3,7 @@
   "compilerOptions": {
     "allowSyntheticDefaultImports": true,
     "composite": true,
+    "customConditions": ["@pnpm/source"],
     "declaration": true,
     "erasableSyntaxOnly": true,
     "esModuleInterop": true,

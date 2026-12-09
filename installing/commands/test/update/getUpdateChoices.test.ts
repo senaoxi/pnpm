@@ -3,7 +3,7 @@ import { stripVTControlCharacters } from 'node:util'
 import { expect, test } from '@jest/globals'
 import chalk from 'chalk'
 
-import { getUpdateChoices } from '../../lib/update/getUpdateChoices.js'
+import { getUpdateChoices } from '../../src/update/getUpdateChoices.js'
 
 test('getUpdateChoices()', () => {
   expect(

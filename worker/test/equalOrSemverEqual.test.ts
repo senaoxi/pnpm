@@ -1,6 +1,6 @@
 import { expect, test } from '@jest/globals'
 
-import { equalOrSemverEqual } from '../lib/equalOrSemverEqual.js'
+import { equalOrSemverEqual } from '../src/equalOrSemverEqual.js'
 
 test('equalOrSemverEqual()', () => {
   expect(equalOrSemverEqual('a', 'a')).toBeTruthy()

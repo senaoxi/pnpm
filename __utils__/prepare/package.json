@@ -26,5 +26,16 @@
     "pnpm",
     "pnpm11"
   ],
-  "repository": "https://github.com/pnpm/pnpm/tree/main/__utils__/prepare"
+  "repository": "https://github.com/pnpm/pnpm/tree/main/__utils__/prepare",
+  "exports": {
+    ".": {
+      "@pnpm/source": "./src/index.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./lib/index.js"
+    }
+  }
 }

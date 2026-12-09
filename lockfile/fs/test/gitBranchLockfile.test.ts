@@ -2,7 +2,7 @@ import path from 'node:path'
 
 import { expect, test } from '@jest/globals'
 
-import { getGitBranchLockfileNames } from '../lib/gitBranchLockfile.js'
+import { getGitBranchLockfileNames } from '../src/gitBranchLockfile.js'
 
 process.chdir(import.meta.dirname)
 

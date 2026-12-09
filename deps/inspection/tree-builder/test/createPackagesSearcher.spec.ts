@@ -1,7 +1,7 @@
 import { expect, test } from '@jest/globals'
 import type { DependencyManifest } from '@pnpm/types'
 
-import { createPackagesSearcher } from '../lib/createPackagesSearcher.js'
+import { createPackagesSearcher } from '../src/createPackagesSearcher.js'
 
 test('packages searcher', () => {
   {

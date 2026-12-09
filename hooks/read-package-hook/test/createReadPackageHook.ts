@@ -1,7 +1,7 @@
 import { expect, jest, test } from '@jest/globals'
 import type { ReadPackageHook } from '@pnpm/types'
 
-import { createReadPackageHook } from '../lib/createReadPackageHook.js'
+import { createReadPackageHook } from '../src/createReadPackageHook.js'
 
 test('createReadPackageHook() is passing directory to all hooks', async () => {
   const hook1 = jest.fn(((manifest) => manifest) as ReadPackageHook)

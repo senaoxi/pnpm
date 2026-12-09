@@ -1,6 +1,6 @@
 import { expect, test } from '@jest/globals'
 
-import { getSaveType } from '../lib/getSaveType.js'
+import { getSaveType } from '../src/getSaveType.js'
 
 test('getSaveType()', () => {
   expect(getSaveType({ saveDev: true })).toBe('devDependencies')

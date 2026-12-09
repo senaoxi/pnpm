@@ -2,7 +2,7 @@ import { expect, test } from '@jest/globals'
 import { LOCKFILE_VERSION } from '@pnpm/constants'
 import type { DepPath, ProjectId } from '@pnpm/types'
 
-import { outdated } from '../lib/outdated.js'
+import { outdated } from '../src/outdated.js'
 
 async function getLatestManifest (packageName: string) {
   return ({

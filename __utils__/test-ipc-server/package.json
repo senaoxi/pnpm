@@ -27,5 +27,11 @@
   "jest": {
     "preset": "@pnpm/jest-config"
   },
-  "repository": "https://github.com/pnpm/pnpm/tree/main/__utils__/test-ipc-server"
+  "repository": "https://github.com/pnpm/pnpm/tree/main/__utils__/test-ipc-server",
+  "exports": {
+    ".": {
+      "@pnpm/source": "./src/index.ts",
+      "default": "./lib/index.js"
+    }
+  }
 }

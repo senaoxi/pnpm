@@ -4,9 +4,9 @@ import { refToRelative } from '@pnpm/deps.path'
 import type { PackageSnapshots } from '@pnpm/lockfile.fs'
 import type { DepPath, Finder } from '@pnpm/types'
 
-import { buildDependencyGraph } from '../lib/buildDependencyGraph.js'
-import { getTree, type MaterializationCache } from '../lib/getTree.js'
-import type { TreeNodeId } from '../lib/TreeNodeId.js'
+import { buildDependencyGraph } from '../src/buildDependencyGraph.js'
+import { getTree, type MaterializationCache } from '../src/getTree.js'
+import type { TreeNodeId } from '../src/TreeNodeId.js'
 
 /**
  * Maps an npm package name to its dependencies.

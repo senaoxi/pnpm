@@ -3,7 +3,7 @@ import path from 'node:path'
 
 import { expect, test } from '@jest/globals'
 
-import { getCacheDir, getConfigDir, getDataDir, getStateDir } from '../lib/dirs.js'
+import { getCacheDir, getConfigDir, getDataDir, getStateDir } from '../src/dirs.js'
 
 test('getCacheDir()', () => {
   expect(getCacheDir({

@@ -5,7 +5,7 @@ import type { ProjectRootDir } from '@pnpm/types'
 import {
   createWorkspaceSpecs,
   updateToWorkspacePackagesFromManifest,
-} from '../lib/updateWorkspaceDependencies.js'
+} from '../src/updateWorkspaceDependencies.js'
 
 const INCLUDE_ALL = {
   dependencies: true,

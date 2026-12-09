@@ -1,6 +1,6 @@
 import { expect, test } from '@jest/globals'
 
-import { createPackageExtender } from '../lib/createPackageExtender.js'
+import { createPackageExtender } from '../src/createPackageExtender.js'
 
 const packageExtender = createPackageExtender({
   foo: {
