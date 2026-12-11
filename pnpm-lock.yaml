@@ -1074,11 +1074,11 @@ importers:
         specifier: 'catalog:'
         version: 5.0.1
       limina:
-        specifier: https://pkg.pr.new/senaoxi/limina@0c28927
-        version: https://pkg.pr.new/senaoxi/limina@0c28927(@typescript/native-preview@7.0.0-dev.20260421.2)(typescript@5.9.3)
+        specifier: https://pkg.pr.new/senaoxi/limina@7e85df3
+        version: https://pkg.pr.new/senaoxi/limina@7e85df3(@typescript/native-preview@7.0.0-dev.20260421.2)(typescript@5.9.3)
       limina-migrate:
-        specifier: https://pkg.pr.new/senaoxi/limina/limina-migrate@0c28927
-        version: https://pkg.pr.new/senaoxi/limina/limina-migrate@0c28927(@typescript/native-preview@7.0.0-dev.20260421.2)(typescript@5.9.3)
+        specifier: https://pkg.pr.new/senaoxi/limina/limina-migrate@7e85df3
+        version: https://pkg.pr.new/senaoxi/limina/limina-migrate@7e85df3(@typescript/native-preview@7.0.0-dev.20260421.2)(typescript@5.9.3)
       rimraf:
         specifier: 'catalog:'
         version: 6.1.3
@@ -14966,8 +14966,8 @@ packages:
     resolution: {integrity: sha512-NVPTth/71cfbdYHqypcO9Lt5WFGTzFEcx81lWd7GDJIgZ95ERdYHGUfCtFejHCyqodKsQkNEx2JCkMpreDty/A==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
-  limina-migrate@https://pkg.pr.new/senaoxi/limina/limina-migrate@0c28927:
-    resolution: {tarball: https://pkg.pr.new/senaoxi/limina/limina-migrate@0c28927}
+  limina-migrate@https://pkg.pr.new/senaoxi/limina/limina-migrate@7e85df3:
+    resolution: {integrity: sha512-/WqZpIFglB8ULjWjTQc/jlSHleVogXIN6Hmh3iqf6evMmaYB6GQohUGi3HTiBZ4ELbT2HFzoTfNUTwNfxOPBhQ==, tarball: https://pkg.pr.new/senaoxi/limina/limina-migrate@7e85df3}
     version: 0.5.0
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
     hasBin: true
@@ -14978,7 +14978,7 @@ packages:
       svelte2tsx: ^0.7.61
       tsx: ^4.9.0
       typescript: '>=5.4.0 <5.10.0 || >=6.0.0 <6.1.0'
-      vue-tsc: '>=2.2.0 <=2.2.12 || >=3.2.0 <=3.2.4'
+      vue-tsc: ^2.2.0 || ^3.2.0
     peerDependenciesMeta:
       '@astrojs/check':
         optional: true
@@ -14993,8 +14993,8 @@ packages:
       vue-tsc:
         optional: true
 
-  limina@https://pkg.pr.new/senaoxi/limina@0c28927:
-    resolution: {tarball: https://pkg.pr.new/senaoxi/limina@0c28927}
+  limina@https://pkg.pr.new/senaoxi/limina@7e85df3:
+    resolution: {integrity: sha512-pMF0j389Lo2ajawlndvdNaPDbZPOu5VPlSGcPTlyACbMCk3gwoGpfkzGOWa9Gpqo+uQ+3LNxzOOTtAxkRnyGOQ==, tarball: https://pkg.pr.new/senaoxi/limina@7e85df3}
     version: 0.5.0
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
     hasBin: true
@@ -15009,7 +15009,7 @@ packages:
       svelte2tsx: ^0.7.61
       tsx: ^4.9.0
       typescript: '>=5.4.0 <5.10.0 || >=6.0.0 <6.1.0'
-      vue-tsc: '>=2.2.0 <=2.2.12 || >=3.2.0 <=3.2.4'
+      vue-tsc: ^2.2.0 || ^3.2.0
     peerDependenciesMeta:
       '@arethetypeswrong/core':
         optional: true
@@ -19346,7 +19346,7 @@ snapshots:
       '@pnpm/types': 1001.3.0
       '@pnpm/util.lex-comparator': 3.0.2
       p-filter: 2.1.0
-      tinyglobby: 0.2.16
+      tinyglobby: 0.2.17
     transitivePeerDependencies:
       - '@pnpm/logger'
 
@@ -19707,7 +19707,7 @@ snapshots:
     dependencies:
       '@pnpm/types': 1001.3.0
       is-subdir: 1.2.0
-      tinyglobby: 0.2.16
+      tinyglobby: 0.2.17
 
   '@pnpm/package-is-installable@1000.0.21(@pnpm/logger@1001.0.1)':
     dependencies:
@@ -22614,6 +22614,10 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.4
 
+  fdir@6.5.0(picomatch@4.0.7):
+    optionalDependencies:
+      picomatch: 4.0.7
+
   fetch-blob@2.1.2: {}
 
   figures@6.1.0:
@@ -23675,7 +23679,7 @@ snapshots:
       jest-regex-util: 30.0.1
       jest-util: 30.3.0
       jest-worker: 30.3.0
-      picomatch: 4.0.4
+      picomatch: 4.0.7
       walker: 1.0.8
     optionalDependencies:
       fsevents: 2.3.3
@@ -23690,7 +23694,7 @@ snapshots:
       jest-regex-util: 30.4.0
       jest-util: 30.4.0
       jest-worker: 30.4.0
-      picomatch: 4.0.4
+      picomatch: 4.0.7
       walker: 1.0.8
     optionalDependencies:
       fsevents: 2.3.3
@@ -23721,7 +23725,7 @@ snapshots:
       '@types/stack-utils': 2.0.3
       chalk: 4.1.2
       graceful-fs: 4.2.11(patch_hash=68ebc232025360cb3dcd3081f4067f4e9fc022ab6b6f71a3230e86c7a5b337d1)
-      picomatch: 4.0.4
+      picomatch: 4.0.7
       pretty-format: 30.3.0
       slash: 3.0.0
       stack-utils: 2.0.6
@@ -23734,7 +23738,7 @@ snapshots:
       chalk: 4.1.2
       graceful-fs: 4.2.11(patch_hash=68ebc232025360cb3dcd3081f4067f4e9fc022ab6b6f71a3230e86c7a5b337d1)
       jest-util: 30.4.0
-      picomatch: 4.0.4
+      picomatch: 4.0.7
       pretty-format: 30.4.0
       slash: 3.0.0
       stack-utils: 2.0.6
@@ -23919,7 +23923,7 @@ snapshots:
       chalk: 4.1.2
       ci-info: 4.4.0
       graceful-fs: 4.2.11(patch_hash=68ebc232025360cb3dcd3081f4067f4e9fc022ab6b6f71a3230e86c7a5b337d1)
-      picomatch: 4.0.4
+      picomatch: 4.0.7
 
   jest-util@30.4.0:
     dependencies:
@@ -23928,7 +23932,7 @@ snapshots:
       chalk: 4.1.2
       ci-info: 4.4.0
       graceful-fs: 4.2.11(patch_hash=68ebc232025360cb3dcd3081f4067f4e9fc022ab6b6f71a3230e86c7a5b337d1)
-      picomatch: 4.0.4
+      picomatch: 4.0.7
 
   jest-validate@29.7.0:
     dependencies:
@@ -24111,7 +24115,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  limina-migrate@https://pkg.pr.new/senaoxi/limina/limina-migrate@0c28927(@typescript/native-preview@7.0.0-dev.20260421.2)(typescript@5.9.3):
+  limina-migrate@https://pkg.pr.new/senaoxi/limina/limina-migrate@7e85df3(@typescript/native-preview@7.0.0-dev.20260421.2)(typescript@5.9.3):
     dependencies:
       oxc-resolver: 11.25.0
       picomatch: 4.0.7
@@ -24120,7 +24124,7 @@ snapshots:
     optionalDependencies:
       '@typescript/native-preview': 7.0.0-dev.20260421.2
 
-  limina@https://pkg.pr.new/senaoxi/limina@0c28927(@typescript/native-preview@7.0.0-dev.20260421.2)(typescript@5.9.3):
+  limina@https://pkg.pr.new/senaoxi/limina@7e85df3(@typescript/native-preview@7.0.0-dev.20260421.2)(typescript@5.9.3):
     dependencies:
       oxc-resolver: 11.25.0
       picomatch: 4.0.7
@@ -26330,8 +26334,8 @@ snapshots:
 
   tinyglobby@0.2.17:
     dependencies:
-      fdir: 6.5.0(picomatch@4.0.4)
-      picomatch: 4.0.4
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
 
   tinylogic@2.0.0: {}
 
