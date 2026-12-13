@@ -388,6 +388,8 @@ minimumReleaseAgeExclude:
   - write-ini-file
   - write-json5-file
   - write-yaml-file
+  - limina
+  - limina-migrate
 
 nodeVersion: 22.22.3
 
